@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Node
+node_modules/
+package-lock.json
+
+# Model files (large)
+*.h5
+*.pkl
+*.weights.*
+
+# Data (large CSVs)
+*.csv
+*.zip
+*.7z
+
+# IDE
+.idea/
+.vscode/
+.ruff_cache/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

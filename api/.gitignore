@@ -1,0 +1,8 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Virtual Environments (if you made one)
+venv/
+env/
+
